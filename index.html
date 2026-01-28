@@ -1,0 +1,1234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Sushil Shukla — Web Designer & E‑commerce Website Developer</title>
+  <meta name="description" content="Sushil Shukla designs and develops high‑converting business websites and e‑commerce stores (Shopify, WooCommerce, WordPress, Webflow). Fast, SEO‑friendly, premium design—built to generate leads and sales." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Sushil Shukla — Web Designer & E‑commerce Website Developer" />
+  <meta property="og:description" content="High‑converting websites & e‑commerce stores (Shopify, WooCommerce, WordPress, Webflow). Premium design. Fast. SEO‑friendly. Built to grow your business." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="" />
+  <meta property="og:image" content="" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Performance: font loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style>
+    :root{
+      --accent: 109 40 217;   /* violet-700 */
+      --accent2: 219 39 119;  /* fuchsia-600 */
+      --ink: 15 23 42;        /* slate-900 */
+      --paper: 248 250 252;   /* slate-50 */
+    }
+    html{ scroll-behavior:smooth; }
+    body{ font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+
+    /* Subtle premium background */
+    .bg-grid{
+      background-image:
+        radial-gradient(circle at 1px 1px, rgba(15,23,42,.06) 1px, transparent 0);
+      background-size: 28px 28px;
+    }
+
+    /* Scroll reveal */
+    .reveal{ opacity: 0; transform: translateY(10px); filter: blur(6px); transition: opacity .7s ease, transform .7s ease, filter .7s ease; }
+    .reveal.in{ opacity: 1; transform: translateY(0); filter: blur(0); }
+
+    /* Premium focus ring */
+    .focus-ring:focus{ outline: none; box-shadow: 0 0 0 4px rgba(var(--accent), .25); }
+
+    /* Reduce motion */
+    @media (prefers-reduced-motion: reduce){
+      html{ scroll-behavior: auto; }
+      .reveal{ transition: none; }
+      .floaty, .shine{ animation: none !important; }
+    }
+
+    /* Hero accent blobs */
+    .floaty{ animation: floaty 12s ease-in-out infinite; }
+    @keyframes floaty{
+      0%,100%{ transform: translate3d(0,0,0) scale(1); }
+      50%{ transform: translate3d(0,-14px,0) scale(1.02); }
+    }
+
+    /* Subtle button sheen */
+    .shine{ position: relative; overflow: hidden; }
+    .shine::after{
+      content:"";
+      position:absolute; inset:-40% -60%;
+      background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.35) 45%, transparent 60%);
+      transform: translateX(-40%);
+      transition: transform .7s ease;
+      pointer-events:none;
+    }
+    .shine:hover::after{ transform: translateX(40%); }
+
+    /* Better tap targets on mobile */
+    .tap{ min-height: 44px; }
+
+    /* Remove default details marker */
+    details summary{ list-style: none; }
+    details summary::-webkit-details-marker{ display:none; }
+  </style>
+
+  <!-- JSON-LD: Person + Service -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sushil Shukla",
+    "jobTitle": "Freelance Web Designer & E-commerce Website Developer",
+    "url": "",
+    "sameAs": [""],
+    "knowsAbout": [
+      "Web design",
+      "E-commerce website development",
+      "Shopify",
+      "WooCommerce",
+      "WordPress",
+      "Webflow",
+      "SEO",
+      "Conversion rate optimization"
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-[rgb(var(--paper))] text-slate-900 antialiased selection:bg-violet-200/70 selection:text-slate-950">
+  <!-- Skip link -->
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[999] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-slate-900 focus:shadow-lg">Skip to content</a>
+
+  <!-- Header / Nav -->
+  <header class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/75 backdrop-blur supports-[backdrop-filter]:bg-white/60">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#top" class="group inline-flex items-center gap-2" aria-label="Go to top">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-violet-600 to-fuchsia-600 text-white shadow-sm">S</span>
+          <div class="leading-tight">
+            <div class="text-sm font800 font-extrabold tracking-tight text-slate-900">Sushil Shukla</div>
+            <div class="text-xs text-slate-500">Web Designer • E‑commerce Developer</div>
+          </div>
+        </a>
+
+        <nav class="hidden items-center gap-6 md:flex" aria-label="Primary">
+          <a class="text-sm font-medium text-slate-700 hover:text-slate-950" href="#services">Services</a>
+          <a class="text-sm font-medium text-slate-700 hover:text-slate-950" href="#tools">Skills</a>
+          <a class="text-sm font-medium text-slate-700 hover:text-slate-950" href="#work">Work</a>
+          <a class="text-sm font-medium text-slate-700 hover:text-slate-950" href="#about">About</a>
+          <a class="text-sm font-medium text-slate-700 hover:text-slate-950" href="#why">Why me</a>
+          <a class="text-sm font-medium text-slate-700 hover:text-slate-950" href="#contact">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="#contact" class="hidden md:inline-flex tap items-center justify-center rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-slate-800 focus-ring shine">Get a Free Consultation</a>
+          <button id="menuBtn" class="md:hidden tap inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-800 shadow-sm hover:bg-slate-50 focus-ring" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+            <span class="sr-only">Open menu</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="text-slate-800">
+              <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="hidden pb-4 md:hidden">
+        <div class="grid gap-2 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm">
+          <a class="tap rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-950" href="#services">Services</a>
+          <a class="tap rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-950" href="#tools">Skills</a>
+          <a class="tap rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-950" href="#work">Work</a>
+          <a class="tap rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-950" href="#about">About</a>
+          <a class="tap rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-950" href="#why">Why me</a>
+          <a class="tap rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-950" href="#contact">Contact</a>
+          <a href="#contact" class="tap inline-flex items-center justify-center rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-slate-800 focus-ring">Get a Free Consultation</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="relative">
+    <!-- HERO -->
+    <section id="top" class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-grid"></div>
+
+      <!-- Accent blobs -->
+      <div aria-hidden="true" class="pointer-events-none absolute -top-24 left-1/2 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-gradient-to-br from-violet-500/20 to-fuchsia-500/20 blur-3xl floaty"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute -bottom-32 right-[-120px] h-[420px] w-[420px] rounded-full bg-gradient-to-br from-sky-400/15 to-violet-500/15 blur-3xl floaty"></div>
+
+      <div class="mx-auto max-w-6xl px-4 pt-12 pb-12 md:pt-16 md:pb-16">
+        <div class="grid items-center gap-10 md:grid-cols-12">
+          <div class="md:col-span-7">
+            <div class="reveal">
+              <div class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-700 shadow-sm">
+                <span class="inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+                Available for new projects • Websites + E‑commerce
+              </div>
+            </div>
+
+            <h1 class="reveal mt-5 text-4xl font-extrabold tracking-tight text-slate-950 md:text-5xl lg:text-6xl">
+              Building <span class="bg-gradient-to-r from-violet-700 to-fuchsia-600 bg-clip-text text-transparent">High‑Converting</span> Websites & E‑commerce Stores That Grow Your Business
+            </h1>
+
+            <p class="reveal mt-5 text-lg leading-relaxed text-slate-700 md:text-xl">
+              I help SMBs, startups, and store owners launch premium websites and online stores that load fast, rank better, and turn visitors into leads and customers—using Shopify, WooCommerce, WordPress, Webflow, and modern CMS builders.
+            </p>
+
+            <div class="reveal mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <a href="#contact" class="tap inline-flex items-center justify-center rounded-2xl bg-gradient-to-r from-violet-700 to-fuchsia-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:opacity-95 focus-ring shine">
+                Get a Free Consultation
+                <svg class="ml-2" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a href="#work" class="tap inline-flex items-center justify-center rounded-2xl border border-slate-200 bg-white/70 px-5 py-3 text-sm font-semibold text-slate-900 shadow-sm hover:bg-white focus-ring">
+                View My Work
+              </a>
+              <div class="text-sm text-slate-600">
+                <span class="font-semibold text-slate-900">Typical turnaround:</span> 7–21 days
+              </div>
+            </div>
+
+            <div class="reveal mt-8 grid gap-3 sm:grid-cols-3">
+              <div class="rounded-2xl border border-slate-200 bg-white/70 p-4 shadow-sm">
+                <div class="text-sm font-semibold text-slate-950">Conversion-first UX</div>
+                <div class="mt-1 text-sm text-slate-600">Clear offers, CTAs, and trust cues that increase inquiries.</div>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-white/70 p-4 shadow-sm">
+                <div class="text-sm font-semibold text-slate-950">Speed + SEO basics</div>
+                <div class="mt-1 text-sm text-slate-600">Clean structure, optimized assets, and on-page SEO setup.</div>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-white/70 p-4 shadow-sm">
+                <div class="text-sm font-semibold text-slate-950">E‑commerce ready</div>
+                <div class="mt-1 text-sm text-slate-600">Payments, checkout, products, and growth integrations.</div>
+              </div>
+            </div>
+
+            <div class="reveal mt-7 flex flex-wrap items-center gap-3 text-xs text-slate-600">
+              <span class="rounded-full border border-slate-200 bg-white/60 px-3 py-1">Shopify</span>
+              <span class="rounded-full border border-slate-200 bg-white/60 px-3 py-1">WooCommerce</span>
+              <span class="rounded-full border border-slate-200 bg-white/60 px-3 py-1">WordPress</span>
+              <span class="rounded-full border border-slate-200 bg-white/60 px-3 py-1">Webflow</span>
+              <span class="rounded-full border border-slate-200 bg-white/60 px-3 py-1">Meta Ads</span>
+              <span class="rounded-full border border-slate-200 bg-white/60 px-3 py-1">One‑page SEO</span>
+            </div>
+          </div>
+
+          <!-- Hero card -->
+          <div class="md:col-span-5">
+            <div class="reveal rounded-3xl border border-slate-200 bg-white/75 p-6 shadow-lg backdrop-blur">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <div class="text-sm font-semibold text-slate-950">What you get</div>
+                  <div class="mt-1 text-sm text-slate-600">A premium site that looks great—and sells.</div>
+                </div>
+                <div class="rounded-2xl bg-slate-900 px-3 py-1 text-xs font-semibold text-white">Strategy-led</div>
+              </div>
+
+              <div class="mt-5 space-y-3">
+                <div class="flex gap-3">
+                  <div class="mt-1 inline-flex h-8 w-8 items-center justify-center rounded-xl bg-violet-600/10 text-violet-700">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 7 10 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-sm font-semibold text-slate-950">Clarity & positioning</div>
+                    <div class="text-sm text-slate-600">Messaging that explains why you’re the best choice.</div>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <div class="mt-1 inline-flex h-8 w-8 items-center justify-center rounded-xl bg-fuchsia-600/10 text-fuchsia-700">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-sm font-semibold text-slate-950">Faster performance</div>
+                    <div class="text-sm text-slate-600">Optimized pages that feel smooth on mobile.</div>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <div class="mt-1 inline-flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-600/10 text-emerald-700">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12l2-2 4 4L19 4l2 2-12 12L3 12Z" fill="currentColor"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-sm font-semibold text-slate-950">Launch-ready setup</div>
+                    <div class="text-sm text-slate-600">Forms, tracking basics, and scalable CMS workflows.</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-4">
+                <div class="text-xs font-semibold uppercase tracking-wide text-slate-500">Fast start</div>
+                <div class="mt-1 text-sm text-slate-700">Share your goals → I’ll reply with a mini plan (pages, timeline, and a clear next step).</div>
+              </div>
+
+              <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+                <a href="#contact" class="tap inline-flex flex-1 items-center justify-center rounded-2xl bg-slate-900 px-4 py-3 text-sm font-semibold text-white shadow-sm hover:bg-slate-800 focus-ring shine">Request a Quote</a>
+                <a id="whatsAppHero" href="#" class="tap inline-flex flex-1 items-center justify-center rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 shadow-sm hover:bg-slate-50 focus-ring">WhatsApp</a>
+              </div>
+
+              <p class="mt-4 text-xs text-slate-500">No spam. Just a helpful conversation about your website or store.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="border-t border-slate-200/70 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-14 md:py-18">
+        <div class="grid gap-10 md:grid-cols-12 md:items-start">
+          <div class="md:col-span-5">
+            <div class="reveal inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700">About</div>
+            <h2 class="reveal mt-4 text-3xl font-extrabold tracking-tight text-slate-950 md:text-4xl">A designer‑developer who cares about business outcomes.</h2>
+            <p class="reveal mt-4 text-slate-700 leading-relaxed">
+              I’m <span class="font-semibold text-slate-950">Sushil Shukla</span>, a freelance Web Designer & E‑commerce Website Developer. I combine clean, premium design with practical development and marketing fundamentals—so your site doesn’t just look good, it <span class="font-semibold">drives leads, sales, and trust</span>.
+            </p>
+          </div>
+          <div class="md:col-span-7">
+            <div class="reveal grid gap-4 sm:grid-cols-2">
+              <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+                <h3 class="text-sm font-semibold text-slate-950">Platforms I build on</h3>
+                <p class="mt-2 text-sm text-slate-600">WordPress • Webflow • Shopify • WooCommerce • CMS Builder tools (fast launches, easy editing)</p>
+              </div>
+              <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+                <h3 class="text-sm font-semibold text-slate-950">E‑commerce expertise</h3>
+                <p class="mt-2 text-sm text-slate-600">Products, collections, payments, checkout, shipping, speed, and conversion optimization best practices.</p>
+              </div>
+              <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+                <h3 class="text-sm font-semibold text-slate-950">Design + development</h3>
+                <p class="mt-2 text-sm text-slate-600">Modern UI, responsive layouts, clean sections, reusable components, and polished interactions.</p>
+              </div>
+              <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+                <h3 class="text-sm font-semibold text-slate-950">Marketing mindset</h3>
+                <p class="mt-2 text-sm text-slate-600">Basic SEO, landing page structure, tracking readiness, and Meta Ads support for growth.</p>
+              </div>
+            </div>
+
+            <div class="reveal mt-6 rounded-3xl border border-slate-200 bg-gradient-to-br from-violet-50 to-fuchsia-50 p-6">
+              <h3 class="text-sm font-semibold text-slate-950">What I optimize for</h3>
+              <ul class="mt-3 grid gap-2 text-sm text-slate-700 sm:grid-cols-2">
+                <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-violet-700"></span>Clear value proposition above the fold</li>
+                <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-violet-700"></span>Strong CTAs and lead capture points</li>
+                <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-violet-700"></span>Trust builders (proof, process, guarantees)</li>
+                <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-violet-700"></span>Speed, readability, and SEO structure</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="border-t border-slate-200/70 bg-[rgb(var(--paper))]">
+      <div class="mx-auto max-w-6xl px-4 py-14 md:py-18">
+        <div class="max-w-2xl">
+          <div class="reveal inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-700">Services</div>
+          <h2 class="reveal mt-4 text-3xl font-extrabold tracking-tight text-slate-950 md:text-4xl">Business solutions—not just “web design”.</h2>
+          <p class="reveal mt-4 text-slate-700 leading-relaxed">Every service is designed to solve a real business problem: low trust, low conversions, slow site, unclear offer, poor checkout flow, or weak traffic quality.</p>
+        </div>
+
+        <div class="mt-10 grid gap-4 md:grid-cols-2">
+          <!-- Service cards -->
+          <article class="reveal group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <h3 class="text-lg font-bold text-slate-950">Business Website Design & Development</h3>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Problem:</span> Your site looks outdated or doesn’t generate inquiries.</p>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Outcome:</span> A premium, conversion‑focused website that builds trust and turns visits into leads.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Landing pages</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Lead forms</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Analytics-ready</span>
+            </div>
+          </article>
+
+          <article class="reveal group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <h3 class="text-lg font-bold text-slate-950">E‑commerce Website Development (Shopify, WooCommerce)</h3>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Problem:</span> Store traffic isn’t converting or checkout feels confusing.</p>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Outcome:</span> A fast, clean store with optimized product pages and a frictionless checkout experience.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Product UX</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Payments</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Cart/checkout</span>
+            </div>
+          </article>
+
+          <article class="reveal group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <h3 class="text-lg font-bold text-slate-950">CMS Builder Websites</h3>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Problem:</span> You need speed + easy editing without messy code.</p>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Outcome:</span> A scalable CMS website you can update in minutes (pages, blogs, services, case studies).</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Webflow</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">CMS Builder</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Structured content</span>
+            </div>
+          </article>
+
+          <article class="reveal group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <h3 class="text-lg font-bold text-slate-950">Online Store Setup (Products, Payment, Checkout)</h3>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Problem:</span> Store setup feels overwhelming and error‑prone.</p>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Outcome:</span> A launch-ready store configuration so you can start selling confidently.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Collections</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Shipping</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Tax basics</span>
+            </div>
+          </article>
+
+          <article class="reveal group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <h3 class="text-lg font-bold text-slate-950">Website Redesign & Speed Optimization</h3>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Problem:</span> High bounce rate, slow load, and weak first impression.</p>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Outcome:</span> A modern redesign + performance improvements for a smoother experience and better conversions.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Core Web Vitals</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Image optimization</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">UX cleanup</span>
+            </div>
+          </article>
+
+          <article class="reveal group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <h3 class="text-lg font-bold text-slate-950">One‑Page SEO Optimization</h3>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Problem:</span> Your page exists, but it’s not structured to rank or convert.</p>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Outcome:</span> Cleaner headings, meta tags, internal links, and content blocks that support discovery + action.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">H1–H3</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Meta</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Schema basics</span>
+            </div>
+          </article>
+
+          <article class="reveal group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <h3 class="text-lg font-bold text-slate-950">Meta Ads (Facebook & Instagram Ads)</h3>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Problem:</span> You’re running ads, but leads are inconsistent or expensive.</p>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Outcome:</span> Better targeting + creative alignment + landing page readiness for higher-quality leads.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Lead gen</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Retargeting</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Pixel-ready</span>
+            </div>
+          </article>
+
+          <article class="reveal group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <h3 class="text-lg font-bold text-slate-950">Social Media Management</h3>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Problem:</span> Inconsistent posting and unclear content direction.</p>
+            <p class="mt-2 text-sm text-slate-600"><span class="font-semibold text-slate-900">Outcome:</span> A consistent brand presence that supports trust, awareness, and conversions.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Content plan</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Design templates</span>
+              <span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">Posting schedule</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="reveal mt-10 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="grid gap-4 md:grid-cols-12 md:items-center">
+            <div class="md:col-span-8">
+              <h3 class="text-xl font-extrabold tracking-tight text-slate-950">Not sure what you need?</h3>
+              <p class="mt-1 text-sm text-slate-600">Tell me your goal (leads or sales), your platform, and your timeline. I’ll recommend the best approach in a free consultation.</p>
+            </div>
+            <div class="md:col-span-4 md:flex md:justify-end">
+              <a href="#contact" class="tap inline-flex w-full items-center justify-center rounded-2xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-slate-800 focus-ring shine md:w-auto">Get a Free Consultation</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS / TOOLS -->
+    <section id="tools" class="border-t border-slate-200/70 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-14 md:py-18">
+        <div class="max-w-2xl">
+          <div class="reveal inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700">Skills & tools</div>
+          <h2 class="reveal mt-4 text-3xl font-extrabold tracking-tight text-slate-950 md:text-4xl">The stack I use to ship fast, polished results.</h2>
+          <p class="reveal mt-4 text-slate-700 leading-relaxed">A practical toolkit for modern design systems, CMS workflows, e‑commerce performance, and launch readiness.</p>
+        </div>
+
+        <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- tool card template -->
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-violet-600/10 text-violet-700">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 17V7a2 2 0 0 1 2-2h6l8 8v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 5v6h6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-slate-950">HTML5 • CSS3</div>
+                <div class="text-xs text-slate-600">Clean structure + responsive UI</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-sky-500/10 text-sky-700">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M2 17l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-slate-950">Bootstrap</div>
+                <div class="text-xs text-slate-600">Rapid layout building</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-amber-500/10 text-amber-700">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4h16v16H4V4Z" stroke="currentColor" stroke-width="2"/><path d="M8 8h8v8H8V8Z" stroke="currentColor" stroke-width="2"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-slate-950">WordPress</div>
+                <div class="text-xs text-slate-600">Editable + scalable sites</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-emerald-500/10 text-emerald-700">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 7 10 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-slate-950">WooCommerce</div>
+                <div class="text-xs text-slate-600">Sell products with confidence</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-900/10 text-slate-900">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7h10v10H7V7Z" stroke="currentColor" stroke-width="2"/><path d="M4 4h4M16 4h4M4 20h4M16 20h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-slate-950">Shopify</div>
+                <div class="text-xs text-slate-600">Modern storefront UX</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-violet-600/10 text-violet-700">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12a8 8 0 1 0 16 0A8 8 0 1 0 4 12Z" stroke="currentColor" stroke-width="2"/><path d="M4 12h16" stroke="currentColor" stroke-width="2"/><path d="M12 4c2 2 3 5 3 8s-1 6-3 8c-2-2-3-5-3-8s1-6 3-8Z" stroke="currentColor" stroke-width="2"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-slate-950">Webflow</div>
+                <div class="text-xs text-slate-600">Pixel-perfect builds</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-fuchsia-600/10 text-fuchsia-700">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-slate-950">Photoshop • Illustration</div>
+                <div class="text-xs text-slate-600">Brand visuals + assets</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-emerald-600/10 text-emerald-700">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19V5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 17c3-3 5-5 8-5s5 2 8 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-slate-950">E‑commerce optimization</div>
+                <div class="text-xs text-slate-600">Better PDPs + checkout</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-sky-600/10 text-sky-700">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20l9-16H3l9 16Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 20V4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-slate-950">Basic SEO</div>
+                <div class="text-xs text-slate-600">Structure + on-page setup</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-indigo-600/10 text-indigo-700">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z" stroke="currentColor" stroke-width="2"/><path d="M19.5 22a7.5 7.5 0 0 0-15 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-slate-950">Meta Ads Manager</div>
+                <div class="text-xs text-slate-600">Campaign setup support</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-900/10 text-slate-900">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v14H4V5Z" stroke="currentColor" stroke-width="2"/><path d="M8 9h8M8 13h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-slate-950">CMS Builder</div>
+                <div class="text-xs text-slate-600">Fast, editable sections</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / PORTFOLIO -->
+    <section id="work" class="border-t border-slate-200/70 bg-[rgb(var(--paper))]">
+      <div class="mx-auto max-w-6xl px-4 py-14 md:py-18">
+        <div class="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+          <div class="max-w-2xl">
+            <div class="reveal inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-700">Portfolio</div>
+            <h2 class="reveal mt-4 text-3xl font-extrabold tracking-tight text-slate-950 md:text-4xl">Selected work (websites & e‑commerce).</h2>
+            <p class="reveal mt-4 text-slate-700 leading-relaxed">A few examples of the types of projects I deliver: clean design, clear messaging, and conversion-ready pages.</p>
+          </div>
+          <div class="reveal flex flex-col gap-2 sm:flex-row">
+            <a id="behanceLink" href="#" target="_blank" rel="noreferrer" class="tap inline-flex items-center justify-center rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-slate-900 shadow-sm ring-1 ring-slate-200 hover:bg-slate-50 focus-ring">View Full Projects on Behance</a>
+            <a href="#contact" class="tap inline-flex items-center justify-center rounded-2xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-slate-800 focus-ring shine">Request a Similar Project</a>
+          </div>
+        </div>
+
+        <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3" id="portfolioGrid" aria-label="Portfolio projects">
+          <!-- JS injects project cards -->
+        </div>
+
+        <div class="reveal mt-10 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="grid gap-4 md:grid-cols-12 md:items-center">
+            <div class="md:col-span-8">
+              <h3 class="text-xl font-extrabold tracking-tight text-slate-950">Want a quick audit?</h3>
+              <p class="mt-1 text-sm text-slate-600">Share your current website/store URL. I’ll send 3 actionable improvements (design, UX, or speed) you can implement immediately.</p>
+            </div>
+            <div class="md:col-span-4 md:flex md:justify-end">
+              <a href="#contact" class="tap inline-flex w-full items-center justify-center rounded-2xl bg-gradient-to-r from-violet-700 to-fuchsia-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:opacity-95 focus-ring shine md:w-auto">Get a Free Audit</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE ME -->
+    <section id="why" class="border-t border-slate-200/70 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-14 md:py-18">
+        <div class="max-w-2xl">
+          <div class="reveal inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700">Why choose me</div>
+          <h2 class="reveal mt-4 text-3xl font-extrabold tracking-tight text-slate-950 md:text-4xl">Premium design. Business-first execution. Reliable delivery.</h2>
+          <p class="reveal mt-4 text-slate-700 leading-relaxed">You’re not buying “a website.” You’re investing in a sales asset that makes your business easier to trust, easier to understand, and easier to choose.</p>
+        </div>
+
+        <div class="mt-10 grid gap-4 md:grid-cols-2">
+          <div class="reveal rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h3 class="text-lg font-bold text-slate-950">What you can expect</h3>
+            <ul class="mt-4 space-y-3 text-sm text-slate-700">
+              <li class="flex gap-3"><span class="mt-0.5 inline-flex h-6 w-6 flex-none items-center justify-center rounded-xl bg-violet-600/10 text-violet-700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 7 10 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><span class="font-semibold text-slate-950">Clean & modern</span> design that feels premium.</span></li>
+              <li class="flex gap-3"><span class="mt-0.5 inline-flex h-6 w-6 flex-none items-center justify-center rounded-xl bg-violet-600/10 text-violet-700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 7 10 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><span class="font-semibold text-slate-950">Conversion-focused layouts</span> (CTA, proof, flow).</span></li>
+              <li class="flex gap-3"><span class="mt-0.5 inline-flex h-6 w-6 flex-none items-center justify-center rounded-xl bg-violet-600/10 text-violet-700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 7 10 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><span class="font-semibold text-slate-950">SEO-friendly structure</span> and readable content blocks.</span></li>
+              <li class="flex gap-3"><span class="mt-0.5 inline-flex h-6 w-6 flex-none items-center justify-center rounded-xl bg-violet-600/10 text-violet-700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 7 10 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><span class="font-semibold text-slate-950">E‑commerce-ready</span> setup and performance considerations.</span></li>
+              <li class="flex gap-3"><span class="mt-0.5 inline-flex h-6 w-6 flex-none items-center justify-center rounded-xl bg-violet-600/10 text-violet-700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 7 10 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><span class="font-semibold text-slate-950">On-time delivery</span> with clear milestones.</span></li>
+              <li class="flex gap-3"><span class="mt-0.5 inline-flex h-6 w-6 flex-none items-center justify-center rounded-xl bg-violet-600/10 text-violet-700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 7 10 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><span class="font-semibold text-slate-950">Long-term support</span> and collaboration mindset.</span></li>
+            </ul>
+          </div>
+
+          <div class="reveal rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-50 to-white p-6 shadow-sm">
+            <h3 class="text-lg font-bold text-slate-950">My simple process</h3>
+            <ol class="mt-4 space-y-4 text-sm text-slate-700">
+              <li class="flex gap-3">
+                <span class="inline-flex h-7 w-7 flex-none items-center justify-center rounded-xl bg-slate-900 text-white text-xs font-bold">1</span>
+                <div>
+                  <div class="font-semibold text-slate-950">Discovery & goals</div>
+                  <div class="text-slate-600">Understand your offer, audience, and success metrics (leads/sales).</div>
+                </div>
+              </li>
+              <li class="flex gap-3">
+                <span class="inline-flex h-7 w-7 flex-none items-center justify-center rounded-xl bg-slate-900 text-white text-xs font-bold">2</span>
+                <div>
+                  <div class="font-semibold text-slate-950">Wireframe & design</div>
+                  <div class="text-slate-600">A clean layout with strong hierarchy, proof, and CTAs.</div>
+                </div>
+              </li>
+              <li class="flex gap-3">
+                <span class="inline-flex h-7 w-7 flex-none items-center justify-center rounded-xl bg-slate-900 text-white text-xs font-bold">3</span>
+                <div>
+                  <div class="font-semibold text-slate-950">Build & optimize</div>
+                  <div class="text-slate-600">Responsive build, speed improvements, and SEO basics.</div>
+                </div>
+              </li>
+              <li class="flex gap-3">
+                <span class="inline-flex h-7 w-7 flex-none items-center justify-center rounded-xl bg-slate-900 text-white text-xs font-bold">4</span>
+                <div>
+                  <div class="font-semibold text-slate-950">Launch & iterate</div>
+                  <div class="text-slate-600">QA, analytics readiness, and post-launch support.</div>
+                </div>
+              </li>
+            </ol>
+
+            <div class="mt-6 rounded-2xl border border-slate-200 bg-white p-4">
+              <div class="text-xs font-semibold uppercase tracking-wide text-slate-500">Best for</div>
+              <p class="mt-1 text-sm text-slate-700">SMBs • E‑commerce owners • Startups • Coaches & consultants • Agencies outsourcing web builds</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / FINAL CTA -->
+    <section id="contact" class="border-t border-slate-200/70 bg-[rgb(var(--paper))]">
+      <div class="mx-auto max-w-6xl px-4 py-14 md:py-18">
+        <div class="grid gap-10 md:grid-cols-12 md:items-start">
+          <div class="md:col-span-5">
+            <div class="reveal inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-700">Contact</div>
+            <h2 class="reveal mt-4 text-3xl font-extrabold tracking-tight text-slate-950 md:text-4xl">Ready to launch or upgrade your website or online store? Let’s talk.</h2>
+            <p class="reveal mt-4 text-slate-700 leading-relaxed">Fill the form and I’ll reply with next steps. If you prefer, message me on WhatsApp for a faster conversation.</p>
+
+            <div class="reveal mt-6 grid gap-3">
+              <a id="emailLink" href="#" class="tap flex items-center justify-between rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 shadow-sm hover:bg-slate-50 focus-ring">
+                <span class="inline-flex items-center gap-2">
+                  <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-slate-900/10 text-slate-900">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  Email
+                </span>
+                <span class="text-xs text-slate-500" id="emailText">your@email.com</span>
+              </a>
+
+              <a id="linkedinLink" href="#" target="_blank" rel="noreferrer" class="tap flex items-center justify-between rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 shadow-sm hover:bg-slate-50 focus-ring">
+                <span class="inline-flex items-center gap-2">
+                  <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-sky-500/10 text-sky-700">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V9h4v2a4 4 0 0 1 2-3Z" fill="currentColor"/>
+                      <path d="M2 9h4v12H2V9Z" fill="currentColor"/>
+                      <path d="M4 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z" fill="currentColor"/>
+                    </svg>
+                  </span>
+                  LinkedIn
+                </span>
+                <span class="text-xs text-slate-500">Connect</span>
+              </a>
+
+              <a id="whatsAppContact" href="#" class="tap flex items-center justify-between rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 shadow-sm hover:bg-slate-50 focus-ring">
+                <span class="inline-flex items-center gap-2">
+                  <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-emerald-600/10 text-emerald-700">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.5L3 21l1.9-4.9A8.5 8.5 0 1 1 20.5 11.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                      <path d="M9.2 9.4c.2-.4.4-.4.7-.4h.6c.2 0 .4 0 .5.3l.8 1.8c.1.2 0 .5-.2.6l-.6.5c.5 1 1.3 1.8 2.3 2.3l.5-.6c.2-.2.4-.3.6-.2l1.8.8c.3.1.3.3.3.5v.6c0 .3 0 .5-.4.7-.4.2-1.4.7-3.1.1-1.7-.6-3.4-2.3-4-4-.6-1.7-.1-2.7.1-3.1Z" fill="currentColor"/>
+                    </svg>
+                  </span>
+                  WhatsApp
+                </span>
+                <span class="text-xs text-slate-500" id="waText">Chat</span>
+              </a>
+            </div>
+
+            <div class="reveal mt-8 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+              <h3 class="text-sm font-semibold text-slate-950">UI/UX layout suggestions (conversion-focused)</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-700">
+                <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-violet-700"></span>Keep one primary CTA per section (“Consultation”, “Audit”, “Quote”).</li>
+                <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-violet-700"></span>Show proof near CTAs: projects, testimonials, badges, process.</li>
+                <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-violet-700"></span>Use scannable sections: short lines, bullets, strong headings.</li>
+                <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-violet-700"></span>Mobile-first: big tap targets, short forms, sticky CTA.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="md:col-span-7">
+            <div class="reveal rounded-3xl border border-slate-200 bg-white p-6 shadow-lg">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <h3 class="text-xl font-extrabold tracking-tight text-slate-950">Get a free consultation</h3>
+                  <p class="mt-1 text-sm text-slate-600">I’ll respond with a clear recommendation + next steps.</p>
+                </div>
+                <div class="hidden sm:block rounded-2xl bg-gradient-to-r from-violet-700 to-fuchsia-600 px-3 py-1 text-xs font-semibold text-white">Lead form</div>
+              </div>
+
+              <form id="leadForm" class="mt-6 grid gap-4" autocomplete="on" novalidate>
+                <div class="grid gap-4 sm:grid-cols-2">
+                  <div>
+                    <label for="name" class="text-sm font-semibold text-slate-900">Name</label>
+                    <input id="name" name="name" type="text" class="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm focus-ring" placeholder="Your name" required />
+                  </div>
+                  <div>
+                    <label for="email" class="text-sm font-semibold text-slate-900">Email</label>
+                    <input id="email" name="email" type="email" class="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm focus-ring" placeholder="you@company.com" required />
+                  </div>
+                </div>
+
+                <div class="grid gap-4 sm:grid-cols-2">
+                  <div>
+                    <label for="company" class="text-sm font-semibold text-slate-900">Business / Brand</label>
+                    <input id="company" name="company" type="text" class="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm focus-ring" placeholder="Company name" />
+                  </div>
+                  <div>
+                    <label for="website" class="text-sm font-semibold text-slate-900">Website / Store URL</label>
+                    <input id="website" name="website" type="url" class="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm focus-ring" placeholder="https://" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="service" class="text-sm font-semibold text-slate-900">What do you need help with?</label>
+                  <select id="service" name="service" class="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 shadow-sm focus-ring">
+                    <option value="Business website">Business website</option>
+                    <option value="E-commerce store">E-commerce store</option>
+                    <option value="Redesign / speed optimization">Redesign / speed optimization</option>
+                    <option value="CMS website">CMS website</option>
+                    <option value="One-page SEO">One-page SEO</option>
+                    <option value="Meta Ads">Meta Ads</option>
+                    <option value="Social media management">Social media management</option>
+                    <option value="Not sure">Not sure yet</option>
+                  </select>
+                </div>
+
+                <div class="grid gap-4 sm:grid-cols-2">
+                  <div>
+                    <label for="budget" class="text-sm font-semibold text-slate-900">Budget range</label>
+                    <select id="budget" name="budget" class="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 shadow-sm focus-ring">
+                      <option value="Under $300">Under $300</option>
+                      <option value="$300–$700">$300–$700</option>
+                      <option value="$700–$1500" selected>$700–$1500</option>
+                      <option value="$1500+">$1500+</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="timeline" class="text-sm font-semibold text-slate-900">Timeline</label>
+                    <select id="timeline" name="timeline" class="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 shadow-sm focus-ring">
+                      <option value="ASAP">ASAP</option>
+                      <option value="1–2 weeks">1–2 weeks</option>
+                      <option value="2–4 weeks" selected>2–4 weeks</option>
+                      <option value="1–2 months">1–2 months</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="message" class="text-sm font-semibold text-slate-900">Project details</label>
+                  <textarea id="message" name="message" rows="5" class="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm focus-ring" placeholder="What are you trying to achieve? Any references you like?" required></textarea>
+                </div>
+
+                <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                  <button type="submit" class="tap inline-flex items-center justify-center rounded-2xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-slate-800 focus-ring shine">
+                    Send Request
+                  </button>
+                  <div class="text-xs text-slate-500">
+                    Prefer WhatsApp? <a id="whatsAppInline" href="#" class="font-semibold text-slate-900 underline decoration-slate-300 underline-offset-4 hover:decoration-slate-500">Click to chat</a>
+                  </div>
+                </div>
+
+                <div id="formNote" class="hidden rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-900"></div>
+                <p class="text-xs text-slate-500">By submitting, you agree to be contacted about your request. (No spam.)</p>
+              </form>
+            </div>
+
+            <!-- Branding direction + recommendations -->
+            <div class="reveal mt-6">
+              <details class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+                <summary class="tap flex cursor-pointer items-center justify-between gap-4 rounded-2xl bg-slate-50 px-4 py-3 focus-ring">
+                  <span class="text-sm font-semibold text-slate-950">Branding direction, colors & font recommendations</span>
+                  <svg class="text-slate-700" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </summary>
+                <div class="mt-5 grid gap-5">
+                  <div>
+                    <h4 class="text-sm font-semibold text-slate-950">Overall branding direction</h4>
+                    <p class="mt-2 text-sm text-slate-700">Premium, minimal, agency-style. Off‑white base for clarity; bold violet/fuchsia accent for confident energy; dark ink text for a trustworthy feel. Visual style: clean cards, subtle shadows, gentle gradients, plenty of whitespace.</p>
+                  </div>
+                  <div class="grid gap-3 sm:grid-cols-2">
+                    <div>
+                      <h4 class="text-sm font-semibold text-slate-950">Color palette</h4>
+                      <div class="mt-3 grid grid-cols-4 gap-2">
+                        <div class="h-10 rounded-xl bg-slate-900" title="Ink: #0F172A"></div>
+                        <div class="h-10 rounded-xl bg-slate-50 ring-1 ring-slate-200" title="Paper: #F8FAFC"></div>
+                        <div class="h-10 rounded-xl bg-violet-700" title="Accent: #6D28D9"></div>
+                        <div class="h-10 rounded-xl bg-fuchsia-600" title="Accent 2: #DB2777"></div>
+                      </div>
+                      <p class="mt-2 text-xs text-slate-500">Tip: Use violet for primary CTAs, fuchsia for highlights, and slate for typography.</p>
+                    </div>
+                    <div>
+                      <h4 class="text-sm font-semibold text-slate-950">Typography</h4>
+                      <p class="mt-2 text-sm text-slate-700"><span class="font-semibold">Primary:</span> Inter (modern, readable, premium). <span class="font-semibold">Alternative:</span> Plus Jakarta Sans or Manrope for a similar feel.</p>
+                      <p class="mt-2 text-xs text-slate-500">Hierarchy: bold H1/H2, short paragraphs, bullets, and clear CTA labels.</p>
+                    </div>
+                  </div>
+
+                  <div>
+                    <h4 class="text-sm font-semibold text-slate-950">CTA copy (recommended)</h4>
+                    <div class="mt-3 grid gap-2 text-sm text-slate-700 sm:grid-cols-2">
+                      <div class="rounded-2xl border border-slate-200 bg-white px-4 py-3"><span class="font-semibold text-slate-950">Primary:</span> Get a Free Consultation</div>
+                      <div class="rounded-2xl border border-slate-200 bg-white px-4 py-3"><span class="font-semibold text-slate-950">Secondary:</span> View My Work</div>
+                      <div class="rounded-2xl border border-slate-200 bg-white px-4 py-3"><span class="font-semibold text-slate-950">Mid-page:</span> Get a Free Audit</div>
+                      <div class="rounded-2xl border border-slate-200 bg-white px-4 py-3"><span class="font-semibold text-slate-950">Final:</span> Request a Quote</div>
+                    </div>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Back to top -->
+    <div class="fixed bottom-4 right-4 z-40">
+      <button id="toTop" class="hidden tap rounded-2xl border border-slate-200 bg-white/80 px-3 py-3 text-slate-900 shadow-lg backdrop-blur hover:bg-white focus-ring" aria-label="Back to top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6 11l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200/70 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-10">
+      <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+        <div>
+          <div class="text-sm font-extrabold text-slate-950">Sushil Shukla</div>
+          <div class="mt-1 text-sm text-slate-600">Web Designer & E‑commerce Website Developer</div>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a id="footerBehance" href="#" target="_blank" rel="noreferrer" class="tap rounded-xl border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-100 focus-ring">Behance</a>
+          <a id="footerLinkedIn" href="#" target="_blank" rel="noreferrer" class="tap rounded-xl border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-100 focus-ring">LinkedIn</a>
+          <a id="footerWhatsApp" href="#" class="tap rounded-xl border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-100 focus-ring">WhatsApp</a>
+          <a id="footerEmail" href="#" class="tap rounded-xl border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-100 focus-ring">Email</a>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col gap-2 border-t border-slate-200 pt-6 text-xs text-slate-500 md:flex-row md:items-center md:justify-between">
+        <div>© <span id="year"></span> Sushil Shukla. All rights reserved.</div>
+        <div class="flex items-center gap-3">
+          <span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1">Fast • SEO-friendly • Conversion-focused</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Portfolio Modal -->
+  <div id="modal" class="fixed inset-0 z-[60] hidden" aria-hidden="true" role="dialog" aria-modal="true">
+    <div id="modalBackdrop" class="absolute inset-0 bg-slate-950/40 backdrop-blur-sm"></div>
+    <div class="relative mx-auto flex min-h-screen max-w-3xl items-center px-4 py-10">
+      <div class="w-full rounded-3xl border border-slate-200 bg-white shadow-2xl">
+        <div class="flex items-start justify-between gap-4 border-b border-slate-200 p-6">
+          <div>
+            <div id="modalTag" class="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700">Project</div>
+            <h3 id="modalTitle" class="mt-3 text-2xl font-extrabold tracking-tight text-slate-950">Project title</h3>
+            <p id="modalSubtitle" class="mt-2 text-sm text-slate-600">Short subtitle</p>
+          </div>
+          <button id="modalClose" class="tap rounded-2xl border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-50 focus-ring" aria-label="Close modal">Close</button>
+        </div>
+        <div class="p-6">
+          <div class="grid gap-4 md:grid-cols-3">
+            <div class="md:col-span-2">
+              <div class="rounded-3xl border border-slate-200 bg-gradient-to-br from-violet-50 to-fuchsia-50 p-5">
+                <div class="text-xs font-semibold uppercase tracking-wide text-slate-500">Overview</div>
+                <p id="modalOverview" class="mt-2 text-sm text-slate-700 leading-relaxed"></p>
+              </div>
+              <div class="mt-4 grid gap-4 sm:grid-cols-2">
+                <div class="rounded-3xl border border-slate-200 bg-white p-5">
+                  <div class="text-xs font-semibold uppercase tracking-wide text-slate-500">Problem</div>
+                  <p id="modalProblem" class="mt-2 text-sm text-slate-700"></p>
+                </div>
+                <div class="rounded-3xl border border-slate-200 bg-white p-5">
+                  <div class="text-xs font-semibold uppercase tracking-wide text-slate-500">Solution</div>
+                  <p id="modalSolution" class="mt-2 text-sm text-slate-700"></p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="rounded-3xl border border-slate-200 bg-white p-5">
+                <div class="text-xs font-semibold uppercase tracking-wide text-slate-500">Stack</div>
+                <div id="modalStack" class="mt-3 flex flex-wrap gap-2 text-xs"></div>
+              </div>
+              <a href="#contact" class="tap mt-4 inline-flex w-full items-center justify-center rounded-2xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-slate-800 focus-ring shine">Build something like this</a>
+              <p class="mt-3 text-xs text-slate-500">Note: portfolio items are sample-style placeholders—replace with your real projects anytime.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================
+    // Editable contact constants
+    // =========================
+    const BRAND = {
+      name: 'Sushil Shukla',
+      email: 'your@email.com',
+      linkedIn: 'https://www.linkedin.com/in/',
+      behance: 'https://www.behance.net/',
+      // Use international format without +, e.g. 919999999999
+      whatsappNumber: '919999999999',
+      whatsappDefaultText: "Hi Sushil, I'm interested in a website/e-commerce project. Can we discuss?",
+    };
+
+    const makeWhatsAppUrl = (text) => {
+      const base = `https://wa.me/${BRAND.whatsappNumber}`;
+      const encoded = encodeURIComponent(text || BRAND.whatsappDefaultText);
+      return `${base}?text=${encoded}`;
+    };
+
+    // Populate links
+    const setHref = (id, href) => {
+      const el = document.getElementById(id);
+      if (el) el.href = href;
+    };
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('emailText').textContent = BRAND.email;
+
+    setHref('emailLink', `mailto:${BRAND.email}`);
+    setHref('footerEmail', `mailto:${BRAND.email}`);
+
+    setHref('linkedinLink', BRAND.linkedIn);
+    setHref('footerLinkedIn', BRAND.linkedIn);
+
+    setHref('behanceLink', BRAND.behance);
+    setHref('footerBehance', BRAND.behance);
+
+    setHref('whatsAppHero', makeWhatsAppUrl());
+    setHref('whatsAppContact', makeWhatsAppUrl());
+    setHref('whatsAppInline', makeWhatsAppUrl());
+    setHref('footerWhatsApp', makeWhatsAppUrl());
+
+    // Mobile menu
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    // Close mobile menu on nav click
+    mobileMenu?.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuBtn?.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('in');
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Back to top
+    const toTop = document.getElementById('toTop');
+    const toggleToTop = () => {
+      if (window.scrollY > 700) toTop.classList.remove('hidden');
+      else toTop.classList.add('hidden');
+    };
+    window.addEventListener('scroll', toggleToTop, { passive: true });
+    toggleToTop();
+    toTop?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Portfolio data (replace with real projects)
+    const projects = [
+      {
+        title: 'D2C Skincare Store',
+        tag: 'Shopify • E‑commerce',
+        subtitle: 'Premium storefront UI with conversion-first PDP structure.',
+        overview: 'A modern Shopify storefront concept focused on clean visuals, faster browsing, and stronger product storytelling to increase add-to-cart and checkout completion.',
+        problem: 'Product pages lacked clarity, trust elements, and a consistent design system.',
+        solution: 'Redesigned PDP sections, improved hierarchy, added trust modules, and streamlined the checkout journey.',
+        stack: ['Shopify', 'Theme customization', 'Conversion UX', 'Speed basics']
+      },
+      {
+        title: 'Local Service Business Website',
+        tag: 'WordPress • Lead Gen',
+        subtitle: 'Clear offer + strong CTA flow to increase inquiries.',
+        overview: 'A lead generation website layout designed to build trust quickly, explain services clearly, and capture inquiries with multiple CTAs and a simple form.',
+        problem: 'Visitors weren’t taking action due to weak messaging and unclear next steps.',
+        solution: 'Rebuilt page structure with benefit-led sections, proof, and contact micro-CTAs.',
+        stack: ['WordPress', 'Elementor/CMS', 'On-page SEO', 'Responsive UI']
+      },
+      {
+        title: 'Coach / Consultant Landing Page',
+        tag: 'Webflow • One Page',
+        subtitle: 'Minimal, premium landing with high scannability.',
+        overview: 'A clean one-page site that positions the offer, showcases outcomes, and drives booking requests using a tight narrative and clear call-to-action blocks.',
+        problem: 'The brand lacked a premium look and consistent typography.',
+        solution: 'Introduced a modern visual system (type scale, spacing, cards) with a bold accent for CTAs.',
+        stack: ['Webflow', 'Design system', 'Landing UX', 'Speed-friendly']
+      },
+      {
+        title: 'Restaurant Online Ordering',
+        tag: 'WooCommerce • Store Setup',
+        subtitle: 'Menu/product setup with smoother checkout experience.',
+        overview: 'A store configuration concept for restaurants: categories, add-ons, and frictionless checkout for mobile customers.',
+        problem: 'Complex menu options caused cart confusion and drop-offs.',
+        solution: 'Organized categories, simplified choices, and reduced checkout steps.',
+        stack: ['WooCommerce', 'WordPress', 'Payment setup', 'Mobile UX']
+      },
+      {
+        title: 'Agency Outsource Build',
+        tag: 'CMS Builder • Delivery',
+        subtitle: 'Fast implementation with reusable components.',
+        overview: 'A component-driven build approach for agencies needing reliable delivery: consistent sections, easy edits, and scalable pages.',
+        problem: 'Inconsistent layout and time-consuming edits across pages.',
+        solution: 'Built reusable section blocks and standardized spacing/typography rules.',
+        stack: ['CMS Builder', 'Reusable sections', 'QA checklist', 'Documentation']
+      },
+      {
+        title: 'Website Redesign + Speed Cleanup',
+        tag: 'Redesign • Performance',
+        subtitle: 'Modern UI refresh with cleaner structure for SEO.',
+        overview: 'A redesign concept that improves readability, strengthens the value proposition, and supports better crawling with clear H1–H3 hierarchy.',
+        problem: 'Outdated design, slow load, and unclear information structure.',
+        solution: 'Refined layout, reduced clutter, improved content structure and performance basics.',
+        stack: ['UX redesign', 'Core Web Vitals', 'On-page SEO', 'Content blocks']
+      }
+    ];
+
+    const portfolioGrid = document.getElementById('portfolioGrid');
+    const card = (p, i) => {
+      const el = document.createElement('button');
+      el.type = 'button';
+      el.className = 'reveal group text-left rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md focus-ring';
+      el.innerHTML = `
+        <div class="flex items-start justify-between gap-3">
+          <div class="text-xs font-semibold text-slate-600">${p.tag}</div>
+          <div class="rounded-xl bg-slate-900/5 px-2 py-1 text-[11px] font-semibold text-slate-700">Case</div>
+        </div>
+        <div class="mt-3 text-lg font-extrabold tracking-tight text-slate-950">${p.title}</div>
+        <div class="mt-2 text-sm text-slate-600">${p.subtitle}</div>
+        <div class="mt-4 flex flex-wrap gap-2">${p.stack.slice(0,3).map(s => `<span class="rounded-full bg-slate-50 px-3 py-1 text-xs text-slate-700">${s}</span>`).join('')}</div>
+        <div class="mt-5 inline-flex items-center text-sm font-semibold text-slate-900">View details <span class="ml-1 transition group-hover:translate-x-0.5">→</span></div>
+      `;
+      el.addEventListener('click', () => openModal(i));
+      return el;
+    };
+
+    if (portfolioGrid){
+      projects.forEach((p, i) => portfolioGrid.appendChild(card(p, i)));
+      // Observe newly added reveals
+      portfolioGrid.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    }
+
+    // Modal logic
+    const modal = document.getElementById('modal');
+    const modalBackdrop = document.getElementById('modalBackdrop');
+    const modalClose = document.getElementById('modalClose');
+    let lastFocus = null;
+
+    const openModal = (i) => {
+      const p = projects[i];
+      if (!p) return;
+      lastFocus = document.activeElement;
+
+      document.getElementById('modalTag').textContent = p.tag;
+      document.getElementById('modalTitle').textContent = p.title;
+      document.getElementById('modalSubtitle').textContent = p.subtitle;
+      document.getElementById('modalOverview').textContent = p.overview;
+      document.getElementById('modalProblem').textContent = p.problem;
+      document.getElementById('modalSolution').textContent = p.solution;
+
+      const stackWrap = document.getElementById('modalStack');
+      stackWrap.innerHTML = p.stack.map(s => `<span class="rounded-full bg-slate-50 px-3 py-1 text-slate-700">${s}</span>`).join('');
+
+      modal.classList.remove('hidden');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      modalClose.focus();
+    };
+
+    const closeModal = () => {
+      modal.classList.add('hidden');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    };
+
+    modalBackdrop?.addEventListener('click', closeModal);
+    modalClose?.addEventListener('click', closeModal);
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
+
+    // Lead form submission (client-side demo): opens mailto with structured info
+    const leadForm = document.getElementById('leadForm');
+    const formNote = document.getElementById('formNote');
+
+    const safe = (v) => (v || '').toString().trim();
+
+    leadForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const data = Object.fromEntries(new FormData(leadForm).entries());
+      const name = safe(data.name);
+      const email = safe(data.email);
+      const message = safe(data.message);
+
+      if (!name || !email || !message){
+        formNote.classList.remove('hidden');
+        formNote.classList.remove('border-emerald-200','bg-emerald-50','text-emerald-900');
+        formNote.classList.add('border-amber-200','bg-amber-50','text-amber-900');
+        formNote.textContent = 'Please fill in Name, Email, and Project details.';
+        return;
+      }
+
+      // Prepare email
+      const subject = `Project inquiry — ${safe(data.service)} (${name})`;
+      const body = [
+        `Name: ${name}`,
+        `Email: ${email}`,
+        `Business/Brand: ${safe(data.company)}`,
+        `Website/Store: ${safe(data.website)}`,
+        `Service: ${safe(data.service)}`,
+        `Budget: ${safe(data.budget)}`,
+        `Timeline: ${safe(data.timeline)}`,
+        '',
+        'Project details:',
+        message
+      ].join('\n');
+
+      const mailto = `mailto:${encodeURIComponent(BRAND.email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+      formNote.classList.remove('hidden');
+      formNote.classList.remove('border-amber-200','bg-amber-50','text-amber-900');
+      formNote.classList.add('border-emerald-200','bg-emerald-50','text-emerald-900');
+      formNote.textContent = 'Thanks! Opening your email app with your request—send it and I’ll reply soon.';
+
+      // Also update WhatsApp message with the same details for convenience
+      const waText = `Hi Sushil, I'd like to discuss a project.%0A%0A` +
+        `Name: ${encodeURIComponent(name)}%0A` +
+        `Email: ${encodeURIComponent(email)}%0A` +
+        `Service: ${encodeURIComponent(safe(data.service))}%0A` +
+        `Budget: ${encodeURIComponent(safe(data.budget))}%0A` +
+        `Timeline: ${encodeURIComponent(safe(data.timeline))}%0A` +
+        `Website: ${encodeURIComponent(safe(data.website))}%0A%0A` +
+        `Details: ${encodeURIComponent(message)}`;
+      const waHref = `https://wa.me/${BRAND.whatsappNumber}?text=${waText}`;
+      document.getElementById('whatsAppInline').href = waHref;
+      document.getElementById('whatsAppHero').href = waHref;
+      document.getElementById('whatsAppContact').href = waHref;
+      document.getElementById('footerWhatsApp').href = waHref;
+
+      // Open mailto
+      window.location.href = mailto;
+
+      // Light reset
+      leadForm.reset();
+    });
+
+    // Update WhatsApp label
+    const waLabel = document.getElementById('waText');
+    if (waLabel) waLabel.textContent = `+${BRAND.whatsappNumber}`;
+
+    // Optional: set canonical & OG url automatically if hosted
+    try {
+      const url = window.location.href;
+      document.querySelector('link[rel="canonical"]').setAttribute('href', url);
+      document.querySelector('meta[property="og:url"]').setAttribute('content', url);
+    } catch(e) {}
+  </script>
+</body>
+</html>
